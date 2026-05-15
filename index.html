@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- BLOBS -->
+<div class="blobs">
+  <div class="blob blob1"></div>
+  <div class="blob blob2"></div>
+  <div class="blob blob3"></div>
+</div>
+
+<!-- ══ HEADER ══ -->
+<header>
+  <a href="index.html" class="logo">NexaWeb<span style="opacity:.4">.</span></a>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#process">Process</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#testi">Reviews</a>
+    <a href="#contact" class="nav-cta">Hire Us →</a>
+  </nav>
+  <div class="nav-right">
+    <button class="theme-btn" id="themeBtn" title="Toggle theme" aria-label="Toggle light/dark mode">🌙</button>
+  </div>
+</header>
+
+<!-- ══ HERO ══ -->
+<section class="hero" id="home">
+  <div class="hero-left">
+    <div class="hero-badge"><span></span> Open for Projects — 2026</div>
+    <h1 class="headline">
+      We Build<br>
+      <span class="grad-word">Stunning</span> Web<br>
+      <span class="grad-word2">Experiences</span>
+    </h1>
+    <p>From concept to launch — we craft fast, beautiful & high-converting websites and web apps that grow your business in the digital world.</p>
+    <div class="hero-btns">
+      <a href="#contact" class="btn-p">🚀 Start a Project</a>
+      <a href="#services" class="btn-s">Explore Services ↓</a>
+    </div>
+  </div>
+
+  <!-- HERO SVG ILLUSTRATION -->
+  <div class="hero-visual">
+    <svg viewBox="0 0 500 440" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- Browser window -->
+      <g class="float">
+        <rect x="40" y="30" width="420" height="280" rx="18" fill="#1a1a35" stroke="rgba(124,109,250,.4)" stroke-width="1.5"/>
+        <rect x="40" y="30" width="420" height="48" rx="18" fill="rgba(124,109,250,.15)"/>
+        <rect x="40" y="60" width="420" height="18" fill="rgba(124,109,250,.08)"/>
+        <!-- dots -->
+        <circle cx="70" cy="54" r="6" fill="#f472b6" opacity=".7"/>
+        <circle cx="90" cy="54" r="6" fill="#fbbf24" opacity=".7"/>
+        <circle cx="110" cy="54" r="6" fill="#34d399" opacity=".7"/>
+        <!-- url bar -->
+        <rect x="135" y="46" width="220" height="16" rx="8" fill="rgba(255,255,255,.08)"/>
+        <text x="245" y="58" text-anchor="middle" fill="rgba(255,255,255,.35)" font-size="9" font-family="monospace">nexaweb.studio</text>
+        <!-- content lines -->
+        <rect x="68" y="100" width="180" height="14" rx="6" fill="url(#g1)"/>
+        <rect x="68" y="125" width="240" height="8" rx="4" fill="rgba(255,255,255,.08)"/>
+        <rect x="68" y="143" width="200" height="8" rx="4" fill="rgba(255,255,255,.06)"/>
+        <rect x="68" y="161" width="160" height="8" rx="4" fill="rgba(255,255,255,.05)"/>
+        <rect x="68" y="200" width="90" height="32" rx="16" fill="url(#g2)"/>
+        <text x="113" y="221" text-anchor="middle" fill="white" font-size="10" font-family="sans-serif" font-weight="600">Get Started</text>
+        <!-- right card -->
+        <rect x="300" y="96" width="138" height="170" rx="12" fill="rgba(124,109,250,.12)" stroke="rgba(124,109,250,.25)" stroke-width="1"/>
+        <rect x="315" y="115" width="108" height="65" rx="8" fill="url(#g3)" opacity=".4"/>
+        <rect x="315" y="192" width="80" height="7" rx="3" fill="rgba(255,255,255,.15)"/>
+        <rect x="315" y="207" width="60" height="7" rx="3" fill="rgba(255,255,255,.1)"/>
+        <rect x="315" y="232" width="55" height="20" rx="10" fill="rgba(34,211,238,.3)"/>
+        <text x="342" y="246" text-anchor="middle" fill="rgba(255,255,255,.8)" font-size="8" font-family="sans-serif">View →</text>
+      </g>
+
+      <!-- Floating badge 1 -->
+      <g class="float2" transform="translate(0,0)">
+        <rect x="-10" y="200" width="140" height="50" rx="14" fill="#0d0d2a" stroke="rgba(52,211,153,.4)" stroke-width="1.2"/>
+        <circle cx="18" cy="225" r="12" fill="rgba(52,211,153,.2)" transform="translate(8,0)"/>
+        <text x="26" y="221" fill="#34d399" font-size="14" font-family="sans-serif">✓</text>
+        <text x="52" y="221" fill="rgba(255,255,255,.8)" font-size="9" font-family="sans-serif" font-weight="600">Delivered!</text>
+        <text x="52" y="233" fill="rgba(255,255,255,.4)" font-size="8" font-family="sans-serif">On time delivery</text>
+      </g>
+
+      <!-- Floating badge 2 -->
+      <g class="float3">
+        <rect x="360" y="330" width="130" height="50" rx="14" fill="#0d0d2a" stroke="rgba(244,114,182,.4)" stroke-width="1.2"/>
+        <text x="384" y="355" fill="#f472b6" font-size="14" font-family="sans-serif">⭐</text>
+        <text x="405" y="351" fill="rgba(255,255,255,.8)" font-size="9" font-family="sans-serif" font-weight="600">5.0 Rating</text>
+        <text x="405" y="363" fill="rgba(255,255,255,.4)" font-size="8" font-family="sans-serif">150+ projects</text>
+      </g>
+
+      <!-- Code snippet floating -->
+      <g class="float2">
+        <rect x="20" y="330" width="200" height="90" rx="12" fill="rgba(13,13,31,.95)" stroke="rgba(124,109,250,.3)" stroke-width="1"/>
+        <text x="38" y="357" fill="#a78bfa" font-size="9" font-family="monospace">const</text>
+        <text x="76" y="357" fill="#67e8f9" font-size="9" font-family="monospace">site</text>
+        <text x="96" y="357" fill="rgba(255,255,255,.4)" font-size="9" font-family="monospace">=</text>
+        <text x="108" y="357" fill="#fbbf24" font-size="9" font-family="monospace">NexaWeb</text>
+        <text x="38" y="374" fill="rgba(255,255,255,.25)" font-size="9" font-family="monospace">  .build({</text>
+        <text x="38" y="391" fill="#f9a8d4" font-size="9" font-family="monospace">    design</text>
+        <text x="86" y="391" fill="rgba(255,255,255,.3)" font-size="9" font-family="monospace">:</text>
+        <text x="92" y="391" fill="#86efac" font-size="9" font-family="monospace">'stunning'</text>
+        <text x="38" y="408" fill="rgba(255,255,255,.25)" font-size="9" font-family="monospace">  });</text>
+      </g>
+
+      <defs>
+        <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#7c6dfa"/><stop offset="100%" stop-color="#22d3ee"/></linearGradient>
+        <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#7c6dfa"/><stop offset="100%" stop-color="#f472b6"/></linearGradient>
+        <linearGradient id="g3" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#22d3ee" stop-opacity=".8"/><stop offset="100%" stop-color="#7c6dfa" stop-opacity=".8"/></linearGradient>
+      </defs>
+    </svg>
+  </div>
+</section>
+
+<!-- ══ MARQUEE ══ -->
+<div class="marquee-wrap">
+  <div class="marquee" id="marquee">
+    <span class="marquee-item"><span class="marquee-dot"></span>Web Design</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>React Development</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>E-Commerce</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>SEO Optimization</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>UI/UX Design</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Next.js Apps</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Mobile-First</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Performance Audit</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Web Design</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>React Development</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>E-Commerce</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>SEO Optimization</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>UI/UX Design</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Next.js Apps</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Mobile-First</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Performance Audit</span>
+  </div>
+</div>
+
+<!-- ══ SERVICES ══ -->
+<section id="services">
+  <div class="sec-header rv">
+    <span class="sec-tag">// What We Offer</span>
+    <h2 class="sec-h">Services That <span class="grad-word">Deliver Results</span></h2>
+    <p class="sec-p">Complete web development solutions — from design to deployment — built to impress and built to perform.</p>
+  </div>
+  <div class="services-grid">
+    <div class="s-card rv"><div class="s-icon si1"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="#7c6dfa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>UI/UX Design</h3><p>Pixel-perfect interfaces designed for real users. Wireframes, prototypes, and stunning final designs that convert visitors into customers.</p><div class="s-tags"><span class="stag">Figma</span><span class="stag">Prototyping</span><span class="stag">User Research</span></div></div>
+    <div class="s-card rv"><div class="s-icon si2"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><polyline points="16 18 22 12 16 6" stroke="#22d3ee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="8 6 2 12 8 18" stroke="#22d3ee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>Frontend Development</h3><p>Blazing-fast, responsive websites with smooth animations. Every interaction crafted with modern frameworks for the best user experience.</p><div class="s-tags"><span class="stag">React</span><span class="stag">Next.js</span><span class="stag">TypeScript</span></div></div>
+    <div class="s-card rv"><div class="s-icon si3"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><rect x="2" y="3" width="20" height="14" rx="2" ry="2" stroke="#f472b6" stroke-width="2"/><line x1="8" y1="21" x2="16" y2="21" stroke="#f472b6" stroke-width="2" stroke-linecap="round"/><line x1="12" y1="17" x2="12" y2="21" stroke="#f472b6" stroke-width="2" stroke-linecap="round"/></svg></div><h3>Full-Stack Web Apps</h3><p>End-to-end web applications with powerful backends, secure APIs, and seamless database integrations that scale with your business.</p><div class="s-tags"><span class="stag">Node.js</span><span class="stag">Django</span><span class="stag">PostgreSQL</span></div></div>
+    <div class="s-card rv"><div class="s-icon si4"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><circle cx="9" cy="21" r="1" fill="#34d399"/><circle cx="20" cy="21" r="1" fill="#34d399"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" stroke="#34d399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>E-Commerce Solutions</h3><p>Powerful online stores with seamless checkout, payment gateways, inventory management, and conversion-optimized product pages.</p><div class="s-tags"><span class="stag">Shopify</span><span class="stag">WooCommerce</span><span class="stag">Stripe</span></div></div>
+    <div class="s-card rv"><div class="s-icon si5"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="8" stroke="#fbbf24" stroke-width="2"/><line x1="21" y1="21" x2="16.65" y2="16.65" stroke="#fbbf24" stroke-width="2" stroke-linecap="round"/></svg></div><h3>SEO & Performance</h3><p>Technical SEO audits, Core Web Vitals optimization, and speed improvements that rank your site higher and load 3x faster.</p><div class="s-tags"><span class="stag">Technical SEO</span><span class="stag">Lighthouse 100</span><span class="stag">Analytics</span></div></div>
+    <div class="s-card rv"><div class="s-icon si6"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="#f87171" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>Website Maintenance</h3><p>Ongoing support, security updates, backups, and performance monitoring. Your website stays fast, secure, and always up-to-date.</p><div class="s-tags"><span class="stag">Security</span><span class="stag">Backups</span><span class="stag">Monitoring</span></div></div>
+  </div>
+</section>
+
+<!-- ══ ABOUT ══ -->
+<section id="about">
+  <div class="about-grid">
+    <!-- SVG illustration -->
+    <div class="about-svg rv">
+      <svg viewBox="0 0 460 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- workspace desk -->
+        <rect x="30" y="340" width="400" height="14" rx="7" fill="rgba(124,109,250,.2)"/>
+        <!-- Monitor -->
+        <rect x="130" y="140" width="200" height="140" rx="12" fill="#141430" stroke="rgba(124,109,250,.4)" stroke-width="1.5"/>
+        <rect x="130" y="140" width="200" height="30" rx="12" fill="rgba(124,109,250,.12)"/>
+        <circle cx="148" cy="155" r="4" fill="#f472b6" opacity=".7"/>
+        <circle cx="162" cy="155" r="4" fill="#fbbf24" opacity=".7"/>
+        <circle cx="176" cy="155" r="4" fill="#34d399" opacity=".7"/>
+        <!-- screen content -->
+        <rect x="148" y="184" width="80" height="8" rx="4" fill="url(#g1)"/>
+        <rect x="148" y="202" width="120" height="5" rx="2.5" fill="rgba(255,255,255,.1)"/>
+        <rect x="148" y="215" width="95" height="5" rx="2.5" fill="rgba(255,255,255,.07)"/>
+        <rect x="148" y="228" width="55" height="18" rx="9" fill="url(#g2)"/>
+        <text x="175" y="241" text-anchor="middle" fill="white" font-size="7" font-family="sans-serif">Launch</text>
+        <!-- monitor stand -->
+        <rect x="215" y="280" width="30" height="22" rx="4" fill="rgba(124,109,250,.2)"/>
+        <rect x="195" y="302" width="70" height="8" rx="4" fill="rgba(124,109,250,.25)"/>
+        <!-- Keyboard -->
+        <rect x="140" y="318" width="180" height="18" rx="5" fill="rgba(124,109,250,.12)" stroke="rgba(124,109,250,.25)" stroke-width="1"/>
+        <!-- keys -->
+        <rect x="150" y="322" width="8" height="6" rx="2" fill="rgba(255,255,255,.15)"/>
+        <rect x="163" y="322" width="8" height="6" rx="2" fill="rgba(255,255,255,.15)"/>
+        <rect x="176" y="322" width="8" height="6" rx="2" fill="rgba(255,255,255,.15)"/>
+        <rect x="189" y="322" width="8" height="6" rx="2" fill="rgba(255,255,255,.15)"/>
+        <rect x="202" y="322" width="8" height="6" rx="2" fill="rgba(255,255,255,.15)"/>
+        <rect x="215" y="322" width="8" height="6" rx="2" fill="rgba(255,255,255,.15)"/>
+        <rect x="228" y="322" width="8" height="6" rx="2" fill="rgba(255,255,255,.15)"/>
+        <rect x="241" y="322" width="8" height="6" rx="2" fill="rgba(255,255,255,.15)"/>
+        <rect x="254" y="322" width="8" height="6" rx="2" fill="rgba(255,255,255,.15)"/>
+        <!-- Mouse -->
+        <rect x="340" y="312" width="30" height="40" rx="15" fill="rgba(124,109,250,.15)" stroke="rgba(124,109,250,.3)" stroke-width="1"/>
+        <line x1="355" y1="312" x2="355" y2="332" stroke="rgba(124,109,250,.3)" stroke-width="1"/>
+        <!-- Floating elements -->
+        <g class="float">
+          <rect x="20" y="160" width="95" height="62" rx="12" fill="rgba(13,13,31,.9)" stroke="rgba(34,211,238,.35)" stroke-width="1"/>
+          <text x="35" y="183" fill="rgba(255,255,255,.5)" font-size="8" font-family="sans-serif">Performance</text>
+          <text x="35" y="200" fill="#22d3ee" font-size="18" font-family="sans-serif" font-weight="700">98</text>
+          <text x="66" y="200" fill="rgba(255,255,255,.3)" font-size="8" font-family="sans-serif">/100</text>
+          <rect x="35" y="208" width="60" height="5" rx="2.5" fill="rgba(34,211,238,.15)"/>
+          <rect x="35" y="208" width="54" height="5" rx="2.5" fill="rgba(34,211,238,.6)"/>
+        </g>
+        <g class="float3">
+          <rect x="350" y="155" width="96" height="55" rx="12" fill="rgba(13,13,31,.9)" stroke="rgba(244,114,182,.35)" stroke-width="1"/>
+          <text x="400" y="176" text-anchor="middle" fill="rgba(255,255,255,.5)" font-size="8" font-family="sans-serif">Projects</text>
+          <text x="400" y="198" text-anchor="middle" fill="#f472b6" font-size="18" font-family="sans-serif" font-weight="700">50+</text>
+        </g>
+        <!-- code lines -->
+        <g class="float2">
+          <rect x="40" y="48" width="155" height="88" rx="10" fill="rgba(10,10,28,.95)" stroke="rgba(124,109,250,.3)" stroke-width="1"/>
+          <text x="56" y="70" fill="#a78bfa" font-size="8" font-family="monospace">function</text>
+          <text x="100" y="70" fill="#67e8f9" font-size="8" font-family="monospace">buildSite()</text>
+          <text x="56" y="86" fill="rgba(255,255,255,.25)" font-size="8" font-family="monospace">  return {</text>
+          <text x="56" y="100" fill="#f9a8d4" font-size="8" font-family="monospace">    speed</text>
+          <text x="92" y="100" fill="rgba(255,255,255,.3)" font-size="8" font-family="monospace">:</text>
+          <text x="97" y="100" fill="#86efac" font-size="8" font-family="monospace">'blazing'</text>
+          <text x="56" y="116" fill="rgba(255,255,255,.25)" font-size="8" font-family="monospace">  }</text>
+          <text x="56" y="130" fill="rgba(255,255,255,.25)" font-size="8" font-family="monospace"></text>
+        </g>
+        <defs>
+          <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#7c6dfa"/><stop offset="100%" stop-color="#22d3ee"/></linearGradient>
+          <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#7c6dfa"/><stop offset="100%" stop-color="#f472b6"/></linearGradient>
+        </defs>
+      </svg>
+    </div>
+    <div class="rv">
+      <span class="sec-tag">// About Us</span>
+      <h2 class="sec-h">Building the Web,<br><span class="grad-word">One Pixel at a Time</span></h2>
+      <p class="sec-p">We are a passionate team of web developers and designers based in Karachi, Pakistan. Since 2019, we have been helping startups, small businesses, and enterprises build their digital presence with cutting-edge technology and creative design.</p>
+      <p class="sec-p" style="margin-top:1rem">Our mission is simple: deliver world-class websites that not only look beautiful but also generate real business results — more leads, more sales, more growth.</p>
+      <div class="stat-row">
+        <div class="stat-box"><div class="n">50+</div><div class="l">Projects Done</div></div>
+        <div class="stat-box"><div class="n">98%</div><div class="l">Satisfaction</div></div>
+        <div class="stat-box"><div class="n">3+</div><div class="l">Years Exp.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PROCESS ══ -->
+<section id="process">
+  <div class="sec-header rv center">
+    <span class="sec-tag">// Our Workflow</span>
+    <h2 class="sec-h">How We Work</h2>
+    <p class="sec-p">A proven 4-step process that takes your idea from concept to a live, revenue-generating website.</p>
+  </div>
+  <div class="proc-grid">
+    <div class="proc-card rv"><div class="proc-num">01</div><h3>Discovery & Brief</h3><p>Deep-dive consultation to understand your goals, audience, brand identity, and technical requirements. No guesswork — only clarity.</p></div>
+    <div class="proc-card rv"><div class="proc-num">02</div><h3>Design & Prototype</h3><p>Stunning mockups and interactive prototypes in Figma. You review, feedback, and approve every detail before a single line of code.</p></div>
+    <div class="proc-card rv"><div class="proc-num">03</div><h3>Develop & Build</h3><p>Clean, semantic, and maintainable code written by expert developers. Daily updates and progress reports keep you in the loop.</p></div>
+    <div class="proc-card rv"><div class="proc-num">04</div><h3>Launch & Support</h3><p>Thorough testing across all devices and browsers, then a smooth deployment. 30-day free support included with every project.</p></div>
+  </div>
+</section>
+
+<!-- ══ TECH ══ -->
+<section id="tech" style="background:var(--bg)">
+  <div class="sec-header rv center">
+    <span class="sec-tag">// Tech Stack</span>
+    <h2 class="sec-h">Tools We <span class="grad-word">Master</span></h2>
+    <p class="sec-p">Modern, battle-tested technologies for every kind of web project.</p>
+  </div>
+  <div class="tech-grid rv">
+    <div class="tech-item"><span class="ti">⚛️</span><span class="tn">React</span></div>
+    <div class="tech-item"><span class="ti">▲</span><span class="tn">Next.js</span></div>
+    <div class="tech-item"><span class="ti">🟨</span><span class="tn">JavaScript</span></div>
+    <div class="tech-item"><span class="ti">🔷</span><span class="tn">TypeScript</span></div>
+    <div class="tech-item"><span class="ti">🐍</span><span class="tn">Python</span></div>
+    <div class="tech-item"><span class="ti">🟢</span><span class="tn">Node.js</span></div>
+    <div class="tech-item"><span class="ti">🐘</span><span class="tn">PostgreSQL</span></div>
+    <div class="tech-item"><span class="ti">🍃</span><span class="tn">MongoDB</span></div>
+    <div class="tech-item"><span class="ti">🎨</span><span class="tn">Tailwind</span></div>
+    <div class="tech-item"><span class="ti">💜</span><span class="tn">Figma</span></div>
+    <div class="tech-item"><span class="ti">🐳</span><span class="tn">Docker</span></div>
+    <div class="tech-item"><span class="ti">☁️</span><span class="tn">AWS</span></div>
+    <div class="tech-item"><span class="ti">🔥</span><span class="tn">Firebase</span></div>
+    <div class="tech-item"><span class="ti">▪️</span><span class="tn">Vercel</span></div>
+    <div class="tech-item"><span class="ti">📦</span><span class="tn">WordPress</span></div>
+    <div class="tech-item"><span class="ti">🌀</span><span class="tn">GraphQL</span></div>
+  </div>
+</section>
+
+<!-- ══ PRICING ══ -->
+<section id="pricing">
+  <div class="sec-header rv center">
+    <span class="sec-tag">// Investment</span>
+    <h2 class="sec-h">Transparent <span class="grad-word">Pricing</span></h2>
+    <p class="sec-p">No hidden costs. No surprises. Choose the plan that fits your project.</p>
+  </div>
+  <div class="price-grid">
+    <div class="p-card rv">
+      <div class="p-name">Starter</div>
+      <div class="p-price"><sup></sup>499</div>
+      <div class="p-desc">Perfect for freelancers, small businesses & personal brands who need a clean, fast website.</div>
+      <ul class="p-feat">
+        <li><span class="ck">✓</span> Up to 5 Pages</li>
+        <li><span class="ck">✓</span> Responsive Design</li>
+        <li><span class="ck">✓</span> Contact Form</li>
+        <li><span class="ck">✓</span> Basic SEO Setup</li>
+        <li><span class="ck">✓</span> 1 Revision Round</li>
+        <li><span class="ck">✓</span> 7-Day Delivery</li>
+      </ul>
+      <a href="#contact" class="p-btn">Get Started</a>
+    </div>
+    <div class="p-card hot rv">
+      <div class="hot-tag">⭐ Most Popular</div>
+      <div class="p-name">Professional</div>
+      <div class="p-price"></sup>1,499</div>
+      <div class="p-desc">Ideal for growing businesses that need a powerful, feature-rich web presence that converts.</div>
+      <ul class="p-feat">
+        <li><span class="ck">✓</span> Up to 15 Pages</li>
+        <li><span class="ck">✓</span> Custom UI/UX Design</li>
+        <li><span class="ck">✓</span> CMS Integration</li>
+        <li><span class="ck">✓</span> Full SEO Optimization</li>
+        <li><span class="ck">✓</span> 3 Revision Rounds</li>
+        <li><span class="ck">✓</span> Speed Optimized</li>
+        <li><span class="ck">✓</span> 14-Day Delivery</li>
+      </ul>
+      <a href="#contact" class="p-btn">Get Started</a>
+    </div>
+    <div class="p-card rv">
+      <div class="p-name">Enterprise</div>
+      <div class="p-price">Custom</div>
+      <div class="p-desc">Full-scale web applications, e-commerce platforms & bespoke digital solutions for serious businesses.</div>
+      <ul class="p-feat">
+        <li><span class="ck">✓</span> Unlimited Pages</li>
+        <li><span class="ck">✓</span> Full-Stack Development</li>
+        <li><span class="ck">✓</span> Custom APIs & Backend</li>
+        <li><span class="ck">✓</span> E-Commerce Ready</li>
+        <li><span class="ck">✓</span> Unlimited Revisions</li>
+        <li><span class="ck">✓</span> 3-Month Support</li>
+        <li><span class="ck">✓</span> Dedicated PM</li>
+      </ul>
+      <a href="#contact" class="p-btn">Let's Talk</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TESTIMONIALS ══ -->
+<section id="testi">
+  <div class="sec-header rv center">
+    <span class="sec-tag">// Client Reviews</span>
+    <h2 class="sec-h">What Our <span class="grad-word">Clients Say</span></h2>
+    <p class="sec-p">Real feedback from real businesses who trusted us with their digital presence.</p>
+  </div>
+  <div class="testi-grid">
+    <div class="t-card rv">
+      <div class="t-stars">★★★★★</div>
+      <p class="t-quote">NexaWeb completely transformed our online presence. Our website traffic tripled and leads increased by 280% within 60 days of launch. Absolutely world-class work and professionalism.</p>
+      <div class="t-author"><div class="av av1">AK</div><div><div class="an">Ahmed Khan</div><div class="ar">CEO, TechVentures PK</div></div></div>
+    </div>
+    <div class="t-card rv">
+      <div class="t-stars">★★★★★</div>
+      <p class="t-quote">The attention to detail is extraordinary. They delivered exactly what we envisioned — and then some. Our e-commerce store looks stunning and sales have doubled since launch. 10/10!</p>
+      <div class="t-author"><div class="av av2">SR</div><div><div class="an">Sara Raza</div><div class="ar">Founder, LuxeBrand</div></div></div>
+    </div>
+    <div class="t-card rv">
+      <div class="t-stars">★★★★★</div>
+      <p class="t-quote">Delivered ahead of schedule, 98 Lighthouse score, and our customers constantly compliment the design. If you want a website that truly represents your brand, NexaWeb is the only choice.</p>
+      <div class="t-author"><div class="av av3">MF</div><div><div class="an">Muhammad Farhan</div><div class="ar">Director, ShopLocal</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FAQ ══ -->
+<section id="faq">
+  <div class="faq-inner">
+    <div class="sec-header rv center">
+      <span class="sec-tag">// FAQ</span>
+      <h2 class="sec-h">Got <span class="grad-word">Questions?</span></h2>
+      <p class="sec-p" style="margin:0 auto">Answers to the most common questions about our services.</p>
+    </div>
+    <div class="rv">
+      <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">How long does it take to build a website?<span class="faq-ico">+</span></div><div class="faq-a">A basic 5-page website takes 5–7 days. A professional multi-page site with CMS takes 2–3 weeks. Complex web apps or e-commerce platforms can take 4–8 weeks. We always agree on a firm timeline before starting.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Will my website work perfectly on mobile?<span class="faq-ico">+</span></div><div class="faq-a">Absolutely. Every website we build is fully responsive and rigorously tested on all major devices and browsers — iPhone, Android, iPad, and desktop. Mobile-first design is our default standard, not an afterthought.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Do you provide hosting and domain setup?<span class="faq-ico">+</span></div><div class="faq-a">Yes! We handle everything — domain registration, hosting setup (Vercel, AWS, cPanel, or any host you prefer), SSL certificates, and full deployment. Your site goes live seamlessly, with zero technical headache on your end.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Can I update content myself after launch?<span class="faq-ico">+</span></div><div class="faq-a">Yes! We integrate user-friendly CMS platforms (WordPress, Sanity, or custom admin panels) so you can update text, images, blogs, and products without any coding knowledge. We also provide training on how to use it.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">What is your payment structure?<span class="faq-ico">+</span></div><div class="faq-a">We work on a 50% upfront + 50% on delivery model for standard projects. For larger projects, we can arrange milestone-based payments. We accept bank transfers, Easypaisa, JazzCash, and PayPal.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Do you offer post-launch maintenance?<span class="faq-ico">+</span></div><div class="faq-a">Every project includes 30 days of free bug-fix support. We also offer affordable monthly maintenance plans covering security updates, performance monitoring, content updates, and regular backups. Your site is always in good hands.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CTA BAND ══ -->
+<div class="cta-band rv">
+  <h2>Ready to Build Something <span class="grad-word">Incredible?</span></h2>
+  <p>Join 150+ businesses that trust NexaWeb to build their digital future. Get your free quote today.</p>
+  <a href="#contact" class="btn-p" style="display:inline-flex">🚀 Get a Free Quote</a>
+</div>
+
+<!-- ══ CONTACT ══ -->
+<section id="contact" style="background:var(--bg2)">
+  <div class="contact-wrap">
+    <div class="c-info rv">
+      <span class="sec-tag">// Let's Talk</span>
+      <h2>Start Your<br><span class="grad-word">Project Today</span></h2>
+      <p>Fill out the form and we'll get back to you within 24 hours with a detailed proposal, timeline, and quote. No commitment required.</p>
+      <div class="c-det"><div class="cd-ico">📧</div><a href="mailto:hello@nexaweb.studio">hello@nexaweb.studio</a></div>
+      <div class="c-det"><div class="cd-ico">📞</div><a href="tel:+923001234567">+92 300 123 4567</a></div>
+      <div class="c-det"><div class="cd-ico">📍</div><span>Karachi, Pakistan</span></div>
+      <div class="c-det"><div class="cd-ico">🕐</div><span>Mon–Fri · 9am – 8pm PKT</span></div>
+     
+    </div>
+    <div class="rv">
+      <div class="fg"><label>Full Name</label><input type="text" placeholder="e.g. Ahmed Khan"></div>
+      <div class="fg"><label>Email Address</label><input type="email" placeholder="you@company.com"></div>
+      <div class="fg"><label>Phone (Optional)</label><input type="tel" placeholder="+92 300 0000000"></div>
+      <div class="fg"><label>Service Required</label>
+        <select>
+          <option value="">Choose a service...</option>
+          <option>UI/UX Design</option>
+          <option>Frontend Development</option>
+          <option>Full-Stack Web App</option>
+          <option>E-Commerce Store</option>
+          <option>SEO & Performance</option>
+          <option>Website Maintenance</option>
+          <option>Custom Project</option>
+        </select>
+      </div>
+      <div class="fg"><label>Budget Range</label>
+        <select>
+          <option value="">Select budget...</option>
+          <option>Under $500</option>
+          <option>$500 – $1,500</option>
+          <option>$1,500 – $5,000</option>
+          <option>$5,000 – $15,000</option>
+          <option>$15,000+</option>
+        </select>
+      </div>
+      <div class="fg"><label>Project Description</label><textarea placeholder="Tell us about your project — what you need, your goals, any specific features, and your timeline..."></textarea></div>
+      <button class="sub-btn" id="subBtn">🚀 Send My Request</button>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div class="ft-top">
+    <div class="ft-brand">
+      <a href="#home" class="logo">NexaWeb<span style="opacity:.4">.</span></a>
+      <p>We design and build high-performance websites and web apps that help businesses grow online. Quality code. Stunning design. Delivered on time.</p>
+ 
+    </div>
+    <div class="ft-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#services">UI/UX Design</a></li>
+        <li><a href="#services">Frontend Dev</a></li>
+        <li><a href="#services">Full-Stack Apps</a></li>
+        <li><a href="#services">E-Commerce</a></li>
+        <li><a href="#services">SEO & Speed</a></li>
+        <li><a href="#services">Maintenance</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#process">Our Process</a></li>
+        <li><a href="#tech">Tech Stack</a></li>
+        <li><a href="#testi">Reviews</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Careers</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h4>Resources</h4>
+      <ul>
+        <li><a href="#contact">Free Quote</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#contact">Portfolio</a></li>
+        <li><a href="#contact">Blog</a></li>
+        <li><a href="#contact">Privacy Policy</a></li>
+        <li><a href="#contact">Terms of Use</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="grad-line"></div>
+  <div class="ft-bot">
+    <span>© 2026 NexaWeb Studio. Crafted with ❤️ in Karachi, Pakistan.</span>
+    <div>
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="#">Sitemap</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Theme toggle
+const btn = document.getElementById('themeBtn');
+const html = document.documentElement;
+btn.addEventListener('click', () => {
+  const isDark = html.getAttribute('data-theme') === 'dark';
+  html.setAttribute('data-theme', isDark ? 'light' : 'dark');
+  btn.textContent = isDark ? '🌙' : '☀️';
+});
+
+// Scroll reveal
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('on'); });
+}, { threshold: 0.08 });
+document.querySelectorAll('.rv').forEach(el => observer.observe(el));
+
+// Submit button
+document.getElementById('subBtn').addEventListener('click', function() {
+  this.textContent = '✓ Message Sent!';
+  this.style.background = 'linear-gradient(135deg,#34d399,#059669)';
+  this.style.boxShadow = '0 0 25px rgba(52,211,153,.4)';
+  setTimeout(() => {
+    this.textContent = '🚀 Send My Request';
+    this.style.background = '';
+    this.style.boxShadow = '';
+  }, 3500);
+});
+
+// Active nav highlight on scroll
+const secs = document.querySelectorAll('section[id]');
+const navAs = document.querySelectorAll('nav a[href^="#"]');
+window.addEventListener('scroll', () => {
+  let cur = '';
+  secs.forEach(s => { if(window.scrollY >= s.offsetTop - 90) cur = s.id; });
+  navAs.forEach(a => { a.style.color = (a.getAttribute('href') === '#' + cur) ? 'var(--text)' : ''; });
+}, {passive:true});
+</script>ss
+</body>
+</html>
